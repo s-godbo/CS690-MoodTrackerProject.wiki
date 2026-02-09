@@ -66,3 +66,31 @@ We create a software that helps detect patterns in a person's mood based on real
 ### Prototype
 
 ### Prioritization
+
+**High Priorities:** These items are considered **high priority** because they are needed to show mood trend data associated with a person, which is the main business requirement.
+* UC1: Collect mood data
+* [FR1: A person shall log-in](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/1)
+* [FR2: A person shall enter their mood each day](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/2)
+* [FR3: System shall store mood data in a persistent way](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/3)
+* UC2: Report on mood person data
+* [FR10: System will display mood trend data](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/10)
+* [FR11: System will count up number of days per mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/11)
+* [NFR: Usability - Simple to use](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/18)
+
+**Medium Priorities: ** These items are considered **medium priority** because they are needed to show trigger data associated with a person, which may help in identifying the person's mood. Also, reporting the number of days per mood and logging out are nice to have, but shouldn't have a large effect on the overall business requirement.
+* [FR4: A person shall log out](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/4)
+* [FR9: System will report number of days per mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/9)
+* UC3: Collect possible trigger data
+* [FR5: A person shall enter weather data](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/5)
+* [FR6: A person shall enter their sleep data](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/6)
+* [FR7: A person shall enter their stress level for the day](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/7)
+* [FR8: A person shall enter daily interaction data for the day](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/8)
+* [FR17: System to store person's trigger data in a persistent way](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/17)
+* UC4: Report on trigger person data
+* [FR13: System will add up trigger data per mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/13)
+* [FR14: System will report out trigger data](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/14)
+
+**Low Priorities:** These items are considered **low priority** because they are not specifically noted in the business requirement, but they help to clearly identify and wrap the mood and trigger patterns together.
+* UC5: Notify for mood, trigger, and suggested action
+* [FR15: System to notify person if mood not excellent and report possible trigger](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/15)
+* [FR16: System to notify person on possible action to take to improve mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/16)
