@@ -30,6 +30,14 @@ She closes the notebook, thinking, “There has to be a better way to track how 
 We create a software that helps detect patterns in a person's mood based on real data of the person.
 
 ### Use Cases
+* UC1: Collect mood data
+    * [FR1: A person shall log-in](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/1)
+    * [FR2: A person shall enter their mood each day](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/2)
+    * [FR3: System shall store mood data in a persistent way](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/3)
+    * [FR4: A person shall log out](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/4)
+
+* UC2: Report on mood person data
+    * [FR9: System will report number of days per mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/9)
 
 ### Constraints
 * The UI will be console-based.
