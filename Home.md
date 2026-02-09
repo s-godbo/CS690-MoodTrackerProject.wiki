@@ -30,3 +30,12 @@ She closes the notebook, thinking, “There has to be a better way to track how 
 We create a software that helps detect patterns in a person's mood based on real data of the person.
 
 ### Use Cases
+
+### Constraints
+* The UI will be console-based.
+* Dotnet latest version used (10).
+
+### Prototype
+
+### Prioritization
+
