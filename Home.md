@@ -77,7 +77,7 @@ We create a software that helps detect patterns in a person's mood based on real
 * [FR11: System will count up number of days per mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/11)
 * [NFR: Usability - Simple to use](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/18)
 
-**Medium Priorities: ** These items are considered **medium priority** because they are needed to show trigger data associated with a person, which may help in identifying the person's mood. Also, reporting the number of days per mood and logging out are nice to have, but shouldn't have a large effect on the overall business requirement.
+**Medium Priorities:** These items are considered **medium priority** because they are needed to show trigger data associated with a person, which may help in identifying the person's mood. Also, reporting the number of days per mood and logging out are nice to have, but shouldn't have a large effect on the overall business requirement.
 * [FR4: A person shall log out](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/4)
 * [FR9: System will report number of days per mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/9)
 * UC3: Collect possible trigger data
