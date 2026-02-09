@@ -38,6 +38,26 @@ We create a software that helps detect patterns in a person's mood based on real
 
 * UC2: Report on mood person data
     * [FR9: System will report number of days per mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/9)
+    * [FR10: System will display mood trend data](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/10)
+    * [FR11: System will count up number of days per mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/11)
+
+* UC3: Collect possible trigger data
+    * [FR5: A person shall enter weather data](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/5)
+    * [FR6: A person shall enter their sleep data](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/6)
+    * [FR7: A person shall enter their stress level for the day](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/7)
+    * [FR8: A person shall enter daily interaction data for the day](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/8)
+    * [FR17: System to store person's trigger data in a persistent way](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/17)
+
+* UC4: Report on trigger person data
+    * [FR13: System will add up trigger data per mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/13)
+    * [FR14: System will report out trigger data](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/14)
+
+* UC5: Notify for mood, trigger, and suggested action
+    * [FR15: System to notify person if mood not excellent and report possible trigger](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/15)
+    * [FR16: System to notify person on possible action to take to improve mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/16)
+
+* Non-Functional Requirement
+    * [NFR: Usability - Simple to use](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/18)
 
 ### Constraints
 * The UI will be console-based.
@@ -46,4 +66,3 @@ We create a software that helps detect patterns in a person's mood based on real
 ### Prototype
 
 ### Prioritization
-
