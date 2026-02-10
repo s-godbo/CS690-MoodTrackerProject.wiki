@@ -64,6 +64,7 @@ We create a software that helps detect patterns in a person's mood based on real
 * Dotnet latest version used (10).
 
 ### Prototype
+* [Prototype](https://github.com/s-godbo/CS690-MoodTrackerProject/wiki/Prototype)
 
 ### Prioritization
 
