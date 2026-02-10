@@ -57,7 +57,7 @@ We create a software that helps detect patterns in a person's mood based on real
     * [FR16: System to notify person on possible action to take to improve mood](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/16)
 
 * Non-Functional Requirement
-    * [NFR: Usability - Simple to use](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/18)
+    * [NFR: Usability - Simple to use](https://github.com/s-godbo/CS690-MoodTrackerProject/issues/18)  - System should be easy to use, so person will not be overwhelmed and can easily enter data quickly.
 
 ### Constraints
 * The UI will be console-based.
