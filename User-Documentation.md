@@ -31,6 +31,10 @@ You will be prompted to select your mood first:
     * Finally, you will select how you felt when you woke up that day:
 <img width="522" height="142" alt="image" src="https://github.com/user-attachments/assets/9d5ccc08-afb5-4379-9ce0-3a450b569020" />
 
+    * You will possibly see trigger advice listed depending on the data you have entered. If you had an excellent day, then there will be no advice. If you had any other mood day, then you may see advice if you had high stress, negative interactions, woke up feeling tired, or entered a cloudy day. The advice may look something like this:
+<img width="717" height="255" alt="image" src="https://github.com/user-attachments/assets/23636612-a1d7-4ae7-8155-151fc18181cf" />
+
+
     * You can select 'continue' to record another day (this will take you through the above prompts again, starting with selecting your overall mood for the day
 <img width="541" height="207" alt="image" src="https://github.com/user-attachments/assets/d2ef6479-93ec-4404-b54a-7e90301faa56" />
 
